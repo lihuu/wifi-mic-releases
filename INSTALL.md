@@ -1,7 +1,7 @@
 # 完整安装说明（Mac / Windows 电脑 + 安卓手机）
 
 - 下载页：<https://github.com/lihuu/wifi-mic-releases/releases/latest>
-- 下载 **全包** `WiFiMic-1.0.0-all.zip`，解压后按下面说明逐个装。
+- 下载 **全包** `WiFiMic-1.0.1-all.zip`，解压后按下面说明逐个装。
 - 装的是哪一台电脑就装哪个：Mac 或 Windows **二选一**，手机端是同一个 App。
 
 ## 这个工具是干什么的
@@ -14,9 +14,9 @@
 
 | 文件 | 给谁 |
 | --- | --- |
-| `WiFiMic-1.0.0-macOS.pkg` | 电脑端 · Mac（macOS 13.0+，仅 Apple Silicon M 系列芯片） |
-| `WiFiMic-Setup-1.0.0-x64.exe` | 电脑端 · Windows（Windows 10 / 11，64 位） |
-| `WiFiMic-1.0.0.apk` | 手机端 · 安卓 10 / API 29 及以上 |
+| `WiFiMic-1.0.1-macOS.pkg` | 电脑端 · Mac（macOS 13.0+，仅 Apple Silicon M 系列芯片） |
+| `WiFiMic-Setup-1.0.1-x64.exe` | 电脑端 · Windows（Windows 10 / 11，64 位） |
+| `WiFiMic-1.0.1.apk` | 手机端 · 安卓 10 / API 29 及以上 |
 | `VBCABLE_Driver_Pack45.zip` | Windows 用的虚拟声卡（第三方免费驱动，官方原包） |
 
 ## Mac 用户
@@ -26,13 +26,13 @@
 ### 第一步：安装电脑端（两种方法二选一）
 
 - **方法 1 · 图形界面**（macOS 15+ 不能再「右键→打开」）：
-  1. 双击 `WiFiMic-1.0.0-macOS.pkg`，弹出警告后点「好 / 完成」。
+  1. 双击 `WiFiMic-1.0.1-macOS.pkg`，弹出警告后点「好 / 完成」。
   2. 打开「系统设置 → 隐私与安全性」，拉到下面点「仍要打开」。
   3. 输入 Mac 密码，一路点「继续 / 安装」装完。
 - **方法 2 · 终端一行命令**（最省事）：打开「终端」，输入（把文件拖进窗口可自动填路径）并回车：
 
   ```bash
-  sudo installer -pkg ~/Downloads/WiFiMic-1.0.0/WiFiMic-1.0.0-macOS.pkg -target /
+  sudo installer -pkg ~/Downloads/WiFiMic-1.0.1/WiFiMic-1.0.1-macOS.pkg -target /
   ```
 
   输开机密码后会自动安装驱动、App 并打开菜单栏图标。
@@ -51,7 +51,7 @@
 
 ### 第一步：装电脑端
 
-双击 `WiFiMic-Setup-1.0.0-x64.exe`。
+双击 `WiFiMic-Setup-1.0.1-x64.exe`。
 
 - 如果弹出蓝色的「Windows 已保护你的电脑」：点左边的「更多信息」→ 再点「仍要运行」。（这个安装包没有买代码签名证书，属于正常现象，不是病毒。）
 - 一路「下一步」。到「虚拟声卡」那一页时，不用勾「联网下载」（本压缩包里已经带了 VB-CABLE），直接继续装完。
@@ -68,7 +68,7 @@
 
 ## 安卓手机
 
-把 `WiFiMic-1.0.0.apk` 传到手机上安装。小米 / OPPO / vivo / 华为可能会提示「未知来源应用」，允许这一次即可。
+把 `WiFiMic-1.0.1.apk` 传到手机上安装。小米 / OPPO / vivo / 华为可能会提示「未知来源应用」，允许这一次即可。
 
 打开 App 后按页面顶部的引导完成 3 项设置：
 
